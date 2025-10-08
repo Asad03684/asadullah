@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Text Generator</title>
+  <link rel="stylesheet" href="word gen styling.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Text Generator</h1>
+    <div class="controls">
+      <label>I need 
+        <input type="number" id="amount" min="1" max="10" value="1">
+      </label>
+      <label> of your 
+        <select id="type">
+          <option value="word">words</option>
+          <option value="sentence">sentences</option>
+          <option value="paragraph">paragraphs</option>
+        </select>
+      </label>
+      <button id="generate">Generate</button>
+    </div>
+    <div id="output" class="output"></div>
+  </div>
+
+  <script src="word gen JS.js"></script>
+</body>
+</html>

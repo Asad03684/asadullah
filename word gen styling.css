@@ -1,0 +1,78 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #219EBC;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background: #FB8500;
+  padding: 20px 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  width: 350px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.controls {
+  margin-bottom: 15px;
+}
+
+input, select {
+  padding: 5px;
+  margin: 5px;
+}
+
+button {
+  display: block;
+  margin: 15px auto;
+  padding: 10px 15px;
+  background: #333;
+  color: #FFB703;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #023047;
+}
+
+.output {
+  background: #8ecae6;
+  padding: 15px;
+  border-radius: 5px;
+  min-height: 100px;
+  text-align: left;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* ✅ Mobile Responsive Design */
+@media (max-width: 375px) {
+  .container {
+    width: 90%;   /* shrink to fit smaller screen */
+    padding: 15px;
+  }
+
+  h1 {
+    font-size: 20px;
+  }
+
+  input, select {
+    width: 100%;  /* stack nicely on small screen */
+    margin-bottom: 10px;
+  }
+
+  button {
+    width: 100%;
+    padding: 12px;
+  }
+}
